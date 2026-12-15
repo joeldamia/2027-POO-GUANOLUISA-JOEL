@@ -11,7 +11,7 @@ class Mascota:
         print(f"Nombre: {self.nombre}")
         print(f"Especie: {self.especie}")
         print(f"Edad: {self.edad} años")
-
+        
     def hacer_sonido(self):
         """Describe el sonido que hace la mascota según su especie."""
         sonidos = {
